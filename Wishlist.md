@@ -1,2 +1,2 @@
 - ReactJS introduction/workshop (Requested by: Colin)
-- Origin story of 'datboi' (Requested by: Colin)
+- Origin story of 'datboi' (Requested by: Anonymous)
