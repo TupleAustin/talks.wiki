@@ -1,1 +1,2 @@
-Welcome to the talks wiki!
+- Add talks you'd like to hear to the [Wishlist](https://github.com/TupleAustin/talks/wiki/Wishlist).
+- Read the guide to [claiming a topic](https://github.com/TupleAustin/talks/wiki/Claiming-a-Topic) for a future presentation.
