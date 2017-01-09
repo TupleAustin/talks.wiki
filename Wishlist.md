@@ -1,6 +1,6 @@
 # Talks
 
-- Scripting with the `jq` tool (Requested by: Colin)
+- ~~Scripting with the `jq` tool (Requested by: Colin)~~
 - ES6 Features (Requested by: Colin)
 - ReactJS introduction/lab (Requested by: Colin)
 - ReactNative introduction/lab (Requested by: Colin)
